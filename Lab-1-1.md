@@ -25,3 +25,6 @@ There are 12 IP addresses for yahoo.com
 
 Actual Name: www.champlain.edu
 There is one IP address for www.champlain.edu  
+
+Reflections:
+I had a lot of trouble with this assignment at first, as I had never worked with a virtual machine before, or have any experience with networking. But over time, and with the help of my fellow students and instructor, I was able to figure it all out. This lab taught me how to use basic commands such as ipconfig, tracert, and nslookup, as well as disable the Windows firewall.
