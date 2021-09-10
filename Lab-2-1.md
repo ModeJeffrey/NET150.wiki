@@ -1,3 +1,9 @@
+Important Commands:
+Ping - Test connectivity between two devices
+
+Important Information:
+How to use Packet Tracer to simulate a connection between multiple devices
+
 How do you deploy workstations and switches in Packet Tracer?
 You deploy workstations and switches in Packet Tracer by selecting the [Network Devices] section and selecting [Switches] for switches, and opening the [End Devices] section, and selecting [End Devices] for workstations.
 
