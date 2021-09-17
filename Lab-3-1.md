@@ -6,4 +6,5 @@ Important Concepts: How to use Wireshark to monitor ARP traffic, how to locate a
 
 Questions: N/A
 
-Other: How to dump your ARP cache in Linux: 
+Other: 
+How to dump your ARP cache in Linux: You can dump your ARP cache on Linux with the command ip -s -s neigh flush all.
